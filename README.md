@@ -3,6 +3,7 @@
      <br>SCA Goat<br> Navigating SCA Vulnerabilities, Empowering Mastery<br> <p align="center">
 </p>
 </p>
+</br>.
 
 
 ## What is SCA-Goat?
